@@ -1,0 +1,23 @@
+{
+  "skill_name": "workflow-sop-builder",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "帮我把每天收集 AI 新闻、筛选选题、写短视频大纲的流程变成 Codex 可以执行的 SOP。",
+      "expected_output": "A Markdown SOP with workflow goal, inputs, current workflow decomposition, automation opportunity map, human approval gates, reusable Codex prompt, and verification checklist.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "我做电商，每天要选品、整理卖点、写标题和详情页，但现在都是手动问 AI。帮我把它变成自动化工作流。",
+      "expected_output": "A SOP that classifies product research, listing copy, review, and publishing steps into automate/assist/human approval categories and includes a Codex execution handoff.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "我想把一个重复工作封装成 skill，让 Codex 下次能按流程做，不要只是给我一个提示词。",
+      "expected_output": "A skill-like package plan with SKILL.md, references, assets, scripts, evals, output standards, approval gates, and acceptance criteria.",
+      "files": []
+    }
+  ]
+}

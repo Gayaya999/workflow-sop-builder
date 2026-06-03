@@ -1,4 +1,4 @@
 interface:
   display_name: "重塑工作流"
-  short_description: "将现有流程重塑为 Codex 自动化 SOP"
-  default_prompt: "使用 $workflow-sop-builder，以 Plan Mode 一步一步提问，帮我把现有工作流程重塑为 Codex 自动化 SOP。"
+  short_description: "把重复工作变成 Codex 可执行 SOP 和自动化 handoff"
+  default_prompt: "使用 $workflow-sop-builder，一步一步采访我，把我的重复工作拆成 SOP、自动化机会清单、人工确认点和 Codex 执行 handoff。"
